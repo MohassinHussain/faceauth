@@ -1,0 +1,5 @@
+1️⃣ python Offline/create_face_model.py
+2️⃣ python Offline/train_face_model.py   (optional but recommended)
+3️⃣ python Offline/create_liveness_model.py
+4️⃣ python Online/register.py
+5️⃣ python Online/authenticate.py
